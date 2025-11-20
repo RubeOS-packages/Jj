@@ -1,0 +1,7 @@
+{
+  "name": "ZenTime Split",
+  "description": "A hyper-minimalist split-screen time and timer application designed for focus. Features a distraction-free interface with integrated AI-powered nearby search capability.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
